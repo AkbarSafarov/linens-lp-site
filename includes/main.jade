@@ -1,0 +1,797 @@
+include _header.jade
+<div class="preim_block_wr">
+    <div class="block_inner">
+        <h2 class="title">Почему партнеры доверяют нам производство текстиля?</h2>
+        <div class="inner">
+            <div class="item">
+                <div class="image">
+                    <div class="number">01</div>
+                    <img src="files/pr1.svg" alt="">
+                </div>
+                <div class="name">Собственное производство</div>
+                <div class="text">полный цикл изготовления</div>
+            </div>
+            <div class="item">
+                <div class="image">
+                    <div class="number">02</div>
+                    <img src="files/pr2.svg" alt="">
+                </div>
+                <div class="name">Качество гарантируем!</div>
+                <div class="text">Перед отправкой каждая партия проходит контроль качества. Если обнаружится брак – мы заменим товар за свой счёт</div>
+            </div>
+            <div class="item">
+                <div class="image">
+                    <div class="number">03</div>
+                    <img src="files/pr3.svg" alt="">
+                </div>
+                <div class="name">Ассортимент</div>
+                <div class="text">Широкий выбор тканей и моделей</div>
+            </div>
+            <div class="item">
+                <div class="image">
+                    <div class="number">04</div>
+                    <img src="files/pr4.svg" alt="">
+                </div>
+                <div class="name">Индивидуальный подход</div>
+                <div class="text">Пошив под ваш бренд</div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="banner_block_wr">
+    <div class="block_inner" style="background-image: url(files/bg-b.jpg);">
+        <h2 class="title">Доставка по всему миру</h2>
+        <div class="text">Не знаете, как организовать доставку? Мы поможем подобрать оптимальный логистический вариант и свяжем вас с надёжными перевозчиками, чтобы ваш заказ прибыл быстро и без лишних затрат.</div>
+    </div>
+</div>
+<div class="opt_block_wr">
+    <div class="block_inner">
+        <h2 class="title">Текстиль и одежда под заказ оптом</h2>
+        <div class="text">Мы создаём текстиль и одежду, подходящую для розничных сетей, гостиниц, салонов красоты, корпоративных клиентов и брендов.</div>
+        <div class="inner">
+            <a href="" class="item">
+                <div class="image">
+                    <img src="files/op1.jpg" alt="main._footer.main._footer.main._footer.jade">
+                </div>
+                <div class="inner_i">
+                    <div class="name">Одежда</div>
+                    <div class="body">футболки / худи /  спортивные костюмы</div>
+                </div>
+            </a>
+            <a href="" class="item">
+                <div class="image">
+                    <img src="files/op2.jpg" alt="">
+                </div>
+                <div class="inner_i">
+                    <div class="name">Постельные принадлежности</div>
+                    <div class="body">одеяла / подушки / наматрасники</div>
+                </div>
+            </a>
+            <a href="" class="item">
+                <div class="image">
+                    <img src="files/op3.jpg" alt="">
+                </div>
+                <div class="inner_i">
+                    <div class="name">Банные принадлежности</div>
+                    <div class="body">полотенца / халаты</div>
+                </div>
+            </a>
+            <a href="" class="item">
+                <div class="image">
+                    <img src="files/op4.jpg" alt="">
+                </div>
+                <div class="inner_i">
+                    <div class="name">Корпоративный текстиль</div>
+                    <div class="body">униформа / рекламные изделия</div>
+                </div>
+            </a>
+        </div>
+        <div class="btn_b">
+            <div class="btn_button" data-remodal-target="collback">Оставить заявку</div>
+        </div>
+    </div>
+</div>
+<div class="calc_form" id="calc">
+    <div class="block_inner">
+        <div class="inner">
+            <div class="title">Рассчитайте стоимость вашего заказа за 1 минуту</div>
+            <div class="text">Заполните параметры заказа, и получите точную стоимость производства вашего текстиля.</div>
+            <form action="" id="calcForm">
+                <div class="row">
+                    <div class="field">
+                        <select name="product" id="sel_product">
+                            <option value="" disabled selected>Вид продукции</option>
+                            <option value="futbolka" data-price="500">Футболка</option>
+                            <option value="polo" data-price="800">Поло</option>
+                            <option value="tolstovka" data-price="1200">Толстовка</option>
+                            <option value="kurtka" data-price="1800">Куртка</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <select name="fabric" id="sel_fabric">
+                            <option value="" disabled selected>Тип ткани</option>
+                            <option value="hlopok" data-mult="1.0">Хлопок</option>
+                            <option value="polester" data-mult="1.3">Полиэстер</option>
+                            <option value="flece" data-mult="1.6">Флис</option>
+                            <option value="membrана" data-mult="2.0">Мембрана</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <select name="quantity" id="sel_qty">
+                            <option value="" disabled selected>Количество</option>
+                            <option value="10" data-qty="10" data-discount="1.0">10 шт.</option>
+                            <option value="25" data-qty="25" data-discount="0.95">25 шт. (скидка 5%)</option>
+                            <option value="50" data-qty="50" data-discount="0.9">50 шт. (скидка 10%)</option>
+                            <option value="100" data-qty="100" data-discount="0.82">100 шт. (скидка 18%)</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <select name="size" id="sel_size">
+                            <option value="" disabled selected>Размеры</option>
+                            <option value="s_m_l" data-add="0">S / M / L</option>
+                            <option value="xl_2xl" data-add="100">XL / 2XL</option>
+                            <option value="3xl_4xl" data-add="250">3XL / 4XL</option>
+                            <option value="5xl_plus" data-add="450">5XL и выше</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <select name="logo" id="sel_logo">
+                            <option value="" disabled selected>Нанесение логотипа</option>
+                            <option value="none" data-add="0">Без логотипа</option>
+                            <option value="print" data-add="150">Принт (шелкография)</option>
+                            <option value="embroidery" data-add="300">Вышивка</option>
+                            <option value="thermo" data-add="200">Термоперенос</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <select name="urgency" id="sel_urgency">
+                            <option value="" disabled selected>Срочность производства</option>
+                            <option value="standard" data-mult="1.0">Стандарт (14–21 день)</option>
+                            <option value="fast" data-mult="1.15">Ускоренный (7–13 дней) +15%</option>
+                            <option value="express" data-mult="1.35">Экспресс (3–6 дней) +35%</option>
+                            <option value="urgent" data-mult="1.6">Срочно (1–2 дня) +60%</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="summ">
+                    <div class="summ-left">
+                        <span>Примерная стоимость заказа</span>
+                        <strong id="summ_price">0 $</strong>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="field">
+                        <input type="text" name="name" id="inp_name" placeholder="Имя">
+                    </div>
+                    <div class="field">
+                        <input type="text" name="phone" id="inp_phone" placeholder="Телефон" inputmode="tel">
+                    </div>
+                    <div class="field">
+                        <input type="text" name="email" id="inp_email" placeholder="Эл. почта" inputmode="email">
+                    </div>
+                </div>
+                <textarea name="" id="result_calc" style="display:none;"></textarea>
+                <div class="btn_form">
+                    <button type="button" class="btn_button" id="submitBtn">Отправить на просчёт</button>
+                </div>
+                <div class="police">
+                    <label>
+                        <input type="checkbox" id="agreeCheck">
+                        <i></i>
+                        <span>Нажимая кнопку «Отправить на просчёт», <a href="#">вы принимаете условия обработки пользовательских данных</a></span>
+                    </label>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="about_slider">
+    <div class="block_inner">
+        <div class="left">
+            <div class="title">Только лучшие материалы и надежные поставщики</div>
+            <div class="body">Мы работаем только с ведущими поставщиками сырья и тканей, чтобы обеспечить высокое качество нашей продукции. Все материалы проходят строгий контроль, что гарантирует долговечность, безопасность и комфорт. Благодаря сотрудничеству с лучшими фабриками, мы предлагаем текстиль, который соответствует мировым стандартам. Также мы готовы работать с материалами, предоставленными вами, и произвести продукцию по вашим требованиям.</div>
+        </div>
+        <div class="right">
+            <div class="arrows">
+                <div class="arrow_btn prev"></div>
+                <div class="arrow_btn next"></div>
+            </div>
+            <div class="swiper aboutSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="files/ab.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="files/ab.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="files/ab.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</div>       
+<div class="number_block">
+    <div class="block_inner">
+        <div class="title">От заявки до готовой <br>продукции – всего несколько шагов</div>
+        <div class="inner">
+            <div class="item">
+                <a href="" class="icon"></a>
+                <div class="step">01 <span>Шаг</span></div>
+                <div class="name">Оставляете заявку</div>
+                <div class="text">указываете вид продукции, материал, количество и дополнительные параметры.</div>
+            </div>
+            <div class="item">
+                <a href="" class="icon"></a>
+                <div class="step">02 <span>Шаг</span></div>
+                <div class="name">Менеджер связывается с вами</div>
+                <div class="text">уточняет детали, помогает выбрать лучшие условия</div>
+            </div>
+            <div class="item">
+                <a href="" class="icon"></a>
+                <div class="step">03 <span>Шаг</span></div>
+                <div class="name">Производство</div>
+                <div class="text">запускаем процесс пошива и упаковки вашего заказа.</div>
+            </div>
+            <div class="item">
+                <a href="" class="icon"></a>
+                <div class="step">04 <span>Шаг</span></div>
+                <div class="name">Контроль качества</div>
+                <div class="text">проверяем каждое изделие перед отправкой</div>
+            </div>
+            <div class="item">
+                <a href="" class="icon"></a>
+                <div class="step">05 <span>Шаг</span></div>
+                <div class="name">Доставка </div>
+                <div class="text">отправляем товар удобным способом, а вы получаете готовую продукцию!</div>
+            </div>
+            <div class="more" style="background-image: url(files/bg-more.jpg);">
+                <span class="name">Оставляйте заявку <br> и мы свяжемся <br>с вами</span>
+                <a href="" class="btn_button" data-remodal-target="collback">Оставить заявку</a>
+            </div>
+        </div>
+    </div>
+</div>               
+<div class="tabs_block">
+    <div class="block_inner">
+        <div class="title">Наша продукция</div>
+        <ul class="tab_title">
+            <li><a href="#tab1">Одежда</a></li>
+            <li><a href="#tab2">Постельные принадлежности</a></li>
+            <li><a href="#tab3">Банные принадлежности</a></li>
+            <li><a href="#tab4">Корпоративный текстиль</a></li>
+        </ul>
+        <div class="tab_content">
+            <div class="tab_body" id="tab1">
+                <div class="inner">
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-3.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-3.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab_body" id="tab2">
+                <div class="inner">
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-3.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-3.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab_body" id="tab3">
+                <div class="inner">
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-3.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-3.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="tab_body" id="tab4">
+                <div class="inner">
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-3.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                    
+                    <div class="item">
+                        <div class="image">
+                            <div class="swiper productSwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="files/image-3.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-1.jpg" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="files/image-2.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <div class="inner_item">
+                            <div class="name">Худи женское</div>
+                            <div class="text">Примерное краткое описание в две строки в карточке</div>
+                            <div class="price">Стоимость: <strong>от 100$ за 12 шт.</strong></div>
+                            <a href="" data-remodal-target="collback" class="btn_button">Заказать</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>        
+<div class="payment_delevery">
+    <div class="block_inner">
+        <div class="title">Удобные условия оплаты и доставки</div>
+        <div class="inner">
+            <div class="item">
+                <div class="image">
+                    <img src="files/ic1.svg" alt="">
+                </div>
+                <div class="inner_item">
+                    <div class="name">Бесплатная доставка по Узбекистану</div>
+                    <div class="text">при заказе от 10 единиц</div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="image">
+                    <img src="files/ic2.svg" alt="">
+                </div>
+                <div class="inner_item">
+                    <div class="name">Международная доставка</div>
+                    <div class="text">через ведущие логистические компании по их тарифам</div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="image">
+                    <img src="files/ic3.svg" alt="">
+                </div>
+                <div class="inner_item">
+                    <div class="name">Оплата</div>
+                    <div class="text">наличные, перевод на карту, безналичный расчёт</div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="image">
+                    <img src="files/ic4.svg" alt="">
+                </div>
+                <div class="inner_item">
+                    <div class="name">Предоплата</div>
+                    <div class="text">перед запуском заказа, оставшаяся сумма – перед отправкой</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    
+<div class="partners_block">
+    <div class="block_inner">
+        <div class="title">Удобные условия оплаты и доставки</div>
+        <div class="text">Мы работаем с розничными сетями, отелями, салонами красоты, корпоративными клиентами и брендами.</div>
+        <div class="arrows">
+            <div class="arrow_btn prev"></div>
+            <div class="arrow_btn next"></div>
+        </div>
+    </div>
+</div>      
+<div class="swiper partnersSwiper">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <img src="files/part1.svg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img src="files/part2.svg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img src="files/part3.svg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img src="files/part4.svg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img src="files/part3.svg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img src="files/part4.svg" alt="">
+        </div>
+    </div>
+</div>
+<div class="bottom_form">
+    <div class="block_inner">
+        <div class="inner">
+            <div class="title">Свяжитесь с нами</div>
+            <div class="text">Наши менеджеры готовы помочь вам выбрать лучший вариант и рассчитать стоимость заказа</div>
+            <div class="bottom_inner">
+                <div class="contacts">
+                    <div class="name">Телефон:</div>
+                    <div class="phone contact_item">
+                        <div><a href="tel:+998 91 123-45-67">+998 91 123-45-67</a></div>
+                        <div><a href="tel:+998 91 123-45-67">+998 91 123-45-67</a></div>
+                    </div>
+                    <div class="name">Telegram/Instagram:</div>
+                    <div class="mas contact_item">
+                        <a href="">@manager</a>
+                    </div>
+                    <div class="name">Адрес компании:</div>
+                    <div class="address contact_item">Примерный адрес компании который тут будет</div>
+                </div>
+                <div class="form_block">
+                    <form action="">
+                        <div class="field">
+                            <input type="text" name="name" placeholder="Имя">
+                        </div>
+                        <div class="field">
+                            <input type="text" name="phone" placeholder="Телефон" inputmode="tel">
+                        </div>
+                        <div class="field">
+                            <input type="text" name="email" placeholder="Эл. почта" inputmode="email">
+                        </div>
+                        <div class="field">
+                            <textarea name="" placeholder="Комментарий" id=""></textarea>
+                        </div>
+                        <div class="btn_form">
+                            <button type="button" class="btn_button">Отправить</button>
+                        </div>
+                        <div class="police">
+                            <label>
+                                <input type="checkbox" id="agreeCheck">
+                                <i></i>
+                                <span>Нажимая кнопку «Отправить на просчёт», <a href="#">вы принимаете условия обработки пользовательских данных</a></span>
+                            </label>
+                        </div>
+                    </form>
+                </div>
+            </div>  
+        </div>
+    </div>
+</div>
+include _footer.jade
